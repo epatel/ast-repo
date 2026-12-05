@@ -15,23 +15,15 @@ ref = "latest-tag"
 [sources.org]
 repo = "."
 
+# The baseline leaves what ai.memention.net/setup leaves: the review skill, a card that says
+# how ast manages the copies, and the agent-docs checker. Pattern cards are in no set: their
+# prompts include them, and `ast prompt standing-defaults` adds that card when it is chosen.
+# Other skills are offered per project in the setup's scope step.
 [sets.default]
 description = "Baseline for every project"
 tools = [
-    "agent-skills:skill/double-check",
     "agent-skills:skill/review-agentic-setup",
-    "project-setup:skill/project-setup",
-    "org:card/standing-defaults",
     "org:card/agent-setup",
-    "org:card/code-health",
-    "org:card/cards-instructions",
-    "org:card/cards-procedure",
-    "org:card/hooks-over-prose",
-    "org:card/known-stack",
-    "org:card/two-tier-claude-md",
-    "org:card/project-plan",
-    "org:card/feature-first-structured",
-    "org:card/feature-first-advanced",
     "org:script/check-agent-docs.py",
     "org:command/check-agent-docs",
 ]
@@ -55,13 +47,6 @@ tools = [
     "agent-skills:skill/ste-writing",
     "agent-skills:skill/backward-planning",
 ]
-exclude = [
-    "org:card/standing-defaults",
-    "org:card/code-health",
-    "org:card/known-stack",
-    "org:card/feature-first-structured",
-    "org:card/feature-first-advanced",
-]
 
 [sets.proj-fenix]
 description = "Project Fenix: python-service plus a design system, without minimal-repro"
@@ -71,13 +56,4 @@ tools = [
 ]
 exclude = [
     "agent-skills:skill/minimal-repro",
-]
-
-[sets.memention-setup]
-description = "The tools that ai.memention.net/setup copies into a project"
-tools = [
-    "agent-skills:skill/review-agentic-setup",
-    "org:card/standing-defaults",
-    "org:script/check-agent-docs.py",
-    "org:command/check-agent-docs",
 ]

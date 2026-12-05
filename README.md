@@ -4,9 +4,9 @@ This repo shows how an organisation can publish its agent setup with
 [`ast`](https://github.com/epatel/ai-setup-tool). It holds named **sets** of tools. A project selects one set, and
 `ast` installs the tools of that set into the project and keeps them current.
 
-The content follows the patterns of https://ai.memention.net/setup: skills from
-`epatel/agent-skills`, the project-setup skill, the standing-defaults card and the
-agent-docs checker.
+The content follows https://ai.memention.net/setup, and a project ends up with what that
+setup leaves: the review skill, the agent-docs checker, the skills chosen for the project,
+and the docs that the chosen patterns write.
 
 ## What is in here
 
@@ -32,13 +32,17 @@ agent-docs checker.
 
 Skills are not copied into this repo. The sets refer to them in their own repos.
 
+The pattern cards are in no set. Their prompts include them, so a project does not need a
+copy, just as ai.memention.net/setup only reads them during setup. `ast prompt
+standing-defaults` adds the standing-defaults card when the user chooses that pattern.
+
 ## The sets
 
 ```mermaid
 flowchart TD
-    default["default<br>double-check, review-agentic-setup, project-setup,<br>11 cards, checker script + command"]
+    default["default<br>review-agentic-setup, agent-setup card,<br>checker script + command"]
     python["python-service<br>+ makefile-actions, state-machines, adt-types,<br>clean-modules, focused-refactor, minimal-repro"]
-    docs["docs<br>+ ste-writing, backward-planning<br>− standing-defaults, code-health, known-stack,<br>feature-first-structured, feature-first-advanced cards"]
+    docs["docs<br>+ ste-writing, backward-planning"]
     fenix["proj-fenix<br>+ design-system<br>− minimal-repro"]
     default --> python
     default --> docs
@@ -49,11 +53,10 @@ A set is everything its `extends` parents give, plus its own `tools`, minus its 
 
 | Set | Tools | For |
 | --- | --- | --- |
-| `default` | 16 | Baseline for every project |
-| `python-service` | 22 | Python services and command-line tools |
-| `docs` | 13 | Documentation and writing projects |
-| `proj-fenix` | 22 | One project that needs its own mix |
-| `memention-setup` | 4 | Only what ai.memention.net/setup copies into a project: the review skill, the standing-defaults card, the checker script and command. Extends nothing. |
+| `default` | 4 | Baseline for every project: what ai.memention.net/setup leaves in a project |
+| `python-service` | 10 | Python services and command-line tools |
+| `docs` | 6 | Documentation and writing projects |
+| `proj-fenix` | 10 | One project that needs its own mix |
 
 ## Use it in a project
 
