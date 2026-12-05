@@ -47,13 +47,3 @@ tools = [
     "agent-skills:skill/ste-writing",
     "agent-skills:skill/backward-planning",
 ]
-
-[sets.proj-fenix]
-description = "Project Fenix: python-service plus a design system, without minimal-repro"
-extends = ["python-service"]
-tools = [
-    "agent-skills:skill/design-system",
-]
-exclude = [
-    "agent-skills:skill/minimal-repro",
-]

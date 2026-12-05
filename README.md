@@ -47,10 +47,8 @@ flowchart TD
     default["default<br>review-agentic-setup, agent-setup card,<br>checker script + command"]
     python["python-service<br>+ makefile-actions, state-machines, adt-types,<br>clean-modules, focused-refactor, minimal-repro"]
     docs["docs<br>+ ste-writing, backward-planning"]
-    fenix["proj-fenix<br>+ design-system<br>− minimal-repro"]
     default --> python
     default --> docs
-    python --> fenix
 ```
 
 A set is everything its `extends` parents give, plus its own `tools`, minus its own `exclude`.
@@ -60,7 +58,6 @@ A set is everything its `extends` parents give, plus its own `tools`, minus its 
 | `default` | 4 | Baseline for every project: what ai.memention.net/setup leaves in a project |
 | `python-service` | 10 | Python services and command-line tools |
 | `docs` | 6 | Documentation and writing projects |
-| `proj-fenix` | 10 | One project that needs its own mix |
 
 ## Use it in a project
 
