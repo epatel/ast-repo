@@ -27,6 +27,7 @@ and the docs that the chosen patterns write.
 | `cards/feature-first-advanced.md` | Card from ai.memention.net: peer hooks between features and per-request middleware, on top of feature-first-structured. |
 | `scripts/check-agent-docs.py` | Checker from ai.memention.net for `CLAUDE.md` imports, the card index and the setup record. Read-only, standard library only. |
 | `prompts/setup.md` | Steps that `ast prompt setup epatel/ast-repo` adds after the tools are installed: assess the project, propose the patterns below, apply the confirmed ones, verify. |
+| `prompts/adopt.md` | Steps that `ast prompt adopt epatel/ast-repo` adds: move a project that the older ai.memention.net/setup set up (`.claude/agent-setup.json`) to `ast`, keeping the user's choices. |
 | `prompts/<pattern>.md` | One prompt for each ai.memention.net pattern (`known-stack`, `context-cards`, `feature-first`, `feature-first-advanced`, `two-tier`, `project-plan`, `standing-defaults`, `hooks-over-prose`, `code-health`), plus `anthropic-skills` and `install-tools`. A project prints one with `ast prompt <name>`. Each includes its pattern text from `cards/`. |
 | `setup-changelog.md` | The changelog of the patterns, from ai.memention.net. `ast prompt changelog` prints it with notes for projects that `ast` manages. |
 | `commands/check-agent-docs.md` | Slash command `/check-agent-docs` that runs the script and explains the findings. |

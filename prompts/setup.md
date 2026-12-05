@@ -24,8 +24,10 @@ the installed tools. Do not write `.claude/agent-setup.json`.
      proposes in the scoping summary.
    - Run `ast prompt changelog`. Use its items as a checklist of known fixes for the
      patterns that you can see in the project.
-   - If `.claude/agent-setup.json` exists, an earlier setup copied tools in by hand. Tell
-     the user, and offer `ast prompt adopt` after these steps.
+   - If `.claude/agent-setup.json` exists, the older setup at ai.memention.net/setup ran
+     here and copied tools in by hand. Tell the user. With the user's yes, run
+     `ast prompt adopt epatel/ast-repo` and follow it now: it moves those tools and the
+     user's earlier choices to `ast`. Then continue here.
 
 ### B. Present the scope
 
@@ -33,7 +35,9 @@ Show the user a summary, and ask which patterns to apply:
 
 - the mode (setup or update), and why
 - two or three sentences about what you found: stack, size, state of the docs
-- for each pattern in the table: if you recommend it, with one line of reason
+- for each pattern in the table: if you recommend it, with one line of reason. If
+  `ast.toml` has a line `# Declined ai.memention.net patterns: ...`, the user said no to
+  those before: list them as declined, and do not recommend them unless the user asks
 - for each recommended pattern that needs tools (the `## Requires` table of its pattern):
   what detection found. Detection is read-only (`ast prompt install-tools`, step 1).
   Install nothing yet.
