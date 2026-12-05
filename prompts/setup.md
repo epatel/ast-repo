@@ -83,6 +83,12 @@ For each pattern that the user confirmed, run its prompt command and follow the 
 - When a pattern needs a tool, follow `ast prompt install-tools`. Never install anything
   without the user's yes, and let the user choose where.
 - The patterns document code that exists. They do not restructure or refactor it.
+- If the project has a `Makefile` without `ast` targets, offer two, and add them after a
+  yes: `tools` runs `ast status`, and `tools_update` runs `ast update` and then
+  `git diff --stat`. Each first checks `command -v ast` and, if it is missing, prints that
+  `ast` is not installed and where to get it (`https://epatel.github.io/ai-setup-tool/`).
+  If the Makefile has a numbered menu, add both to it. The `makefile-actions` skill has
+  the same targets.
 - In update mode, apply also the changes from the review report that the user confirmed.
 - Record what the user said no to, so that the next setup does not offer it again. Keep
   one comment line at the top of `ast.toml`, after the existing comments:
