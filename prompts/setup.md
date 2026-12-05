@@ -46,7 +46,21 @@ Show the user a summary, and ask which patterns to apply:
 | Standing Defaults | `ast prompt standing-defaults` | Python venv always, and a migration path for stored data | A project that runs Python or stores data |
 | Hooks Over Prose | `ast prompt hooks-over-prose` | Moves mechanical "always/never" rules into settings and hooks | Instruction files with rules that a script can check |
 | Code Health Feedback ⚗️ | `ast prompt code-health` | Installs aihealth, pinned, and wires it into hooks and MCP | Projects where agents regularly change code |
+| Agent Skills | (see below) | Adds skills from `epatel/agent-skills` beyond the set, or turns off set skills that do not apply | Any project: refactoring, planning, discovery, reviews, writing |
 | Anthropic's skills | `ast prompt anthropic-skills` | Enables plugins from Anthropic's skills marketplace for the project | Web frontends, office documents, work on the Claude API |
+
+For the Agent Skills row:
+
+- The skills of the chosen set are installed already. Name them.
+- Recommend skills outside the set from the agent-skills README, which has one line per
+  skill. Read it at the tag in `ast.lock`: `ast status` shows it next to `agent-skills`
+  (for example `v2026.12.05`), and the README is at
+  `https://raw.githubusercontent.com/epatel/agent-skills/<tag>/README.md`. Recommend from
+  that list, not from memory. `ast list --available` shows which skills are not installed.
+- Name set skills that clearly do not apply to this project.
+- If the user already settled extra skills in step 5 of the ast steps, list them as done.
+- Use only `agent-skills:skill/...` tools. Ignore `agent-skills:card/standing-defaults`:
+  it is that repo's own copy of `org:card/standing-defaults`.
 
 Do not continue until the user confirms the scope.
 
@@ -54,6 +68,9 @@ Do not continue until the user confirms the scope.
 
 For each pattern that the user confirmed, run its prompt command and follow the output.
 
+- Agent Skills: run `ast add <skill>` for each skill that the user confirmed, and
+  `ast disable <skill>` for each set skill that the user turned off. `ast` keeps the record
+  in `ast.toml` and `ast.lock`.
 - Apply Known Stack before Context Cards.
 - Apply Feature-First before Feature-First Advanced and Two-Tier.
 - When a pattern needs a tool, follow `ast prompt install-tools`. Never install anything
