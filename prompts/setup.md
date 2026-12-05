@@ -40,7 +40,7 @@ Show the user a summary, and ask which patterns to apply:
   those before: list them as declined, and do not recommend them unless the user asks
 - for each recommended pattern that needs tools (the `## Requires` table of its pattern):
   what detection found. Detection is read-only (`ast prompt install-tools`, step 1).
-  Install nothing yet.
+  Install nothing yet. A pattern without a `## Requires` section needs no tools.
 
 | Pattern | Prompt | What it does | Best for |
 |---|---|---|---|
@@ -84,6 +84,14 @@ For each pattern that the user confirmed, run its prompt command and follow the 
   without the user's yes, and let the user choose where.
 - The patterns document code that exists. They do not restructure or refactor it.
 - In update mode, apply also the changes from the review report that the user confirmed.
+- Record what the user said no to, so that the next setup does not offer it again. Keep
+  one comment line at the top of `ast.toml`, after the existing comments:
+  `# Declined ai.memention.net patterns: <ids, comma-separated>`. An id is the pattern's
+  prompt name (`project-plan`, `context-cards`, ...) or `skill:<name>` for a skill from
+  `epatel/agent-skills`. List each pattern and recommended skill from the scope that the
+  user did not confirm and the project does not have. If the line exists, keep its ids,
+  add the new ones, and drop the ones that the user applied now. Write no line if
+  nothing was declined.
 
 ### D. Verify
 
