@@ -22,6 +22,10 @@ Do the steps in order. Do not make a commit.
 Run `python3 -I .claude/scripts/check-agent-docs.py .` if that script is installed. Fix each
 ERROR that this pattern caused. Report the others. Judge each WARN.
 
+Where the pattern text below says to follow the setup's *Installing tools* steps at
+https://ai.memention.net/setup, run `ast prompt install-tools` instead. Where it mentions
+the setup record, `ast.toml` and `ast.lock` are the record. Do not fetch that page.
+
 ---
 
 The pattern, in full:

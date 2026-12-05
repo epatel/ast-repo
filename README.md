@@ -28,7 +28,10 @@ and the docs that the chosen patterns write.
 | `scripts/check-agent-docs.py` | Checker from ai.memention.net for `CLAUDE.md` imports, the card index and the setup record. Read-only, standard library only. |
 | `prompts/setup.md` | Steps that `ast prompt setup epatel/ast-repo` adds after the tools are installed: assess the project, propose the patterns below, apply the confirmed ones, verify. |
 | `prompts/<pattern>.md` | One prompt for each ai.memention.net pattern (`known-stack`, `context-cards`, `feature-first`, `feature-first-advanced`, `two-tier`, `project-plan`, `standing-defaults`, `hooks-over-prose`, `code-health`), plus `anthropic-skills` and `install-tools`. A project prints one with `ast prompt <name>`. Each includes its pattern text from `cards/`. |
+| `setup-changelog.md` | The changelog of the patterns, from ai.memention.net. `ast prompt changelog` prints it with notes for projects that `ast` manages. |
 | `commands/check-agent-docs.md` | Slash command `/check-agent-docs` that runs the script and explains the findings. |
+
+The cards, the checker and `setup-changelog.md` are copies of `site/cards/` in the `ai-setup` repo, which is their source. Its tests fail when a copy here differs.
 
 Skills are not copied into this repo. The sets refer to them in their own repos.
 

@@ -1,6 +1,7 @@
-These steps add the documentation patterns of https://ai.memention.net/setup to the tools
-that `ast` installed. `ast.lock` records the installed tools. Do not write
-`.claude/agent-setup.json`.
+These steps add the documentation patterns of ai.memention.net to the tools that `ast`
+installed. Everything you need is in these steps and the `ast prompt` commands they name:
+do not fetch https://ai.memention.net/setup, which is the older process. `ast.lock` records
+the installed tools. Do not write `.claude/agent-setup.json`.
 
 ### A. Assess the project
 
@@ -21,6 +22,8 @@ that `ast` installed. `ast.lock` records the installed tools. Do not write
    - Run the `review-agentic-setup` skill in report-only mode
      (`/review-agentic-setup --report-only`). It writes nothing. Put the changes that it
      proposes in the scoping summary.
+   - Run `ast prompt changelog`. Use its items as a checklist of known fixes for the
+     patterns that you can see in the project.
    - If `.claude/agent-setup.json` exists, an earlier setup copied tools in by hand. Tell
      the user, and offer `ast prompt adopt` after these steps.
 
