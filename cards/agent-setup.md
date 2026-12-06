@@ -20,11 +20,13 @@ and stops.
 | --- | --- |
 | See what is installed and whether anything changed | `ast status` |
 | See what else the org offers | `ast list --available` |
+| See which tools a set has | `ast select --show <set>` |
+| See how a copy differs from its source | `ast diff <tool>` |
 | Take the newest version of the set and its tools | `ast update` |
 | Turn one of the set's tools off in this project | `ast disable <tool>` |
 | Add a tool that the set does not have | `ast add <tool>` |
 | Change to another set | `ast select <set>` |
-| Put back a copy that was deleted or damaged | `ast sync --force` |
+| Put back a copy that was deleted or damaged | `ast add <tool> --force` (only that tool) |
 
 Run `ast update` on its own branch and review the diff of the installed files before you
 merge it. An update can change the instructions that every agent in this project reads.
@@ -37,6 +39,11 @@ merge it. An update can change the instructions that every agent in this project
 
 To change a tool for this project only, turn it off with `ast disable <tool>` and keep your
 own version under a different name.
+
+## Skills
+
+Do not list the skills in `CLAUDE.md`. Claude Code loads each skill by its description, so
+a hand-written list adds nothing and goes stale when `ast` adds or removes a skill.
 
 ## The card index
 
