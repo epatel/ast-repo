@@ -23,11 +23,14 @@ GitHub at that tag.
 3. For each `skill:<name>` in `applied`, run `ast add <name>`. Read the line for that tool;
    lines about other tools repeat earlier results.
    - `adopted`: the copy is the same as the release. `ast` manages it now.
-   - `blocked ... exists and ast does not manage it`: the copy differs. Compare it with the
-     skill's files at the tag in `skills_release`, in `https://github.com/epatel/agent-skills`.
-     If the copy matches that older release, nobody edited it: tell the user so, with what
-     the newer release changes, and run `ast add <name> --force` after the user agrees. If
-     it has local edits, show them and let the user choose.
+   - `blocked ... exists and ast does not manage it`: the copy differs. Newer `ast` says
+     what the copy is (`it is agent-skills <tag>, unedited`, or `it matches no version`),
+     and `ast diff <name>` shows the difference. With an older `ast`, compare the copy with
+     the skill's files at the tag in `skills_release`, in
+     `https://github.com/epatel/agent-skills`. If the copy is an older release, nobody
+     edited it: tell the user so, with what the newer release changes, and run
+     `ast add <name> --force` after the user agrees. If it has local edits, show them and
+     let the user choose.
 4. For each path in `copied`, add the card it came from. `cards/standing-defaults.md` is
    `org:card/standing-defaults`: run `ast add org:card/standing-defaults`. Handle `adopted`
    and `blocked` as in step 3. The record's `sha256` tells whether the copy was edited
