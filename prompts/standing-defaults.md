@@ -11,7 +11,8 @@ Do the steps in order. Do not make a commit.
 2. Read `cards/standing-defaults.md`.
 3. Check the project against it: no dependency installs outside a venv, and a schema
    version with ordered migrations wherever the project stores data.
-4. Report each gap to the user. Do not change code unless the user asks.
+4. Report each gap to the user. Do not change code unless the user asks. The exception
+   is code that you wrote in this session: fix its gaps, and say what you fixed.
 
 ## Check
 

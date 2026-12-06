@@ -9,9 +9,10 @@ Do the steps in order. Do not make a commit.
 2. Write the **Known stack** section in `CLAUDE.md`, between the overview and the commands.
 3. Write one line for each standard concept, with its file paths and any local twist.
    A concept that needs more than one line becomes a card.
-4. Then run a narrowed cards procedure (`ast prompt context-cards`). Write no architecture
-   card if the architecture is a textbook instance of the named stack. Write no domain
-   cards for layers that the lines cover.
+4. Only if the user also confirmed Context Cards: run it next, narrowed
+   (`ast prompt context-cards`). Write no architecture card if the architecture is a
+   textbook instance of the named stack. Write no domain cards for layers that the lines
+   cover. If Context Cards is not in scope, write no cards.
 
 ## Check
 

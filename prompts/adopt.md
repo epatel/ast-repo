@@ -68,8 +68,9 @@ GitHub at that tag.
      that is not in `applied` and not in `declined`. Read `ast prompt changelog` for patterns and fixes
      that are newer than the record's `version`. Say for each if you recommend it and why.
    - Ask which to apply. Add confirmed skills with `ast add <name>`. Apply each confirmed
-     pattern with `ast prompt <name>` and follow it. Add the rest that the user did not
-     confirm to the declined line of step 8.
+     pattern with `ast prompt <name>` and follow it. Add to the declined line of step 8
+     each one that you recommended and the user did not confirm, or that the user turned
+     down. Leave out the ones that you did not recommend.
 10. Run `ast status`. It must exit 0 and list every tool as `ok`. If a tool is still
     `blocked` or waits for the user's decision, keep `.claude/agent-setup.json` for now:
     finish the other steps, and come back to this step after the user decides. When the

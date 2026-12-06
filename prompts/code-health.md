@@ -13,7 +13,8 @@ Do the steps in order. Do not make a commit.
    project's gitignored `.venv/`. Install outside the project only if the user picks that.
 3. Pin the install to the commit of the latest release tag. The pattern shows how to find
    that commit. Someone can move a tag, but nobody can move a commit. Commit the pin: in
-   the dev requirements, or as the install command in `CLAUDE.md`.
+   the dev requirements, or as the install command in `CLAUDE.md`. Never in the runtime
+   requirements (`requirements.txt`): aihealth would install with the app.
 4. Wire `.venv/bin/aihealth` into `.mcp.json` and the hooks in `.claude/settings.json`.
    Merge with the entries that are there, and keep the `[ -x … ]` guard. Add the short
    `CLAUDE.md` section.
