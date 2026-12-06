@@ -10,7 +10,7 @@ the installed tools. Do not write `.claude/agent-setup.json`.
 2. Walk the top-level directory structure.
 3. Note the language and framework, the approximate size (files, modules), and if the
    project has a `cards/` directory or a `CLAUDE.md` in each feature.
-4. If the project has agent docs, run `python3 -I .claude/scripts/check-agent-docs.py .`
+4. If the project has agent docs, run `python3 -I .claude/scripts/check-agent-docs.py .` (with the project's Python: `.venv/bin/python` in place of `python3` when the project has a `.venv/`)
    now (it is read-only) and use its output.
 5. Decide the mode:
    - **setup**: little or no agent structure exists.
@@ -101,7 +101,7 @@ For each pattern that the user confirmed, run its prompt command and follow the 
 
 ### D. Verify
 
-1. Run `python3 -I .claude/scripts/check-agent-docs.py .`. Fix each ERROR that the
+1. Run `python3 -I .claude/scripts/check-agent-docs.py .` (with the project's Python: `.venv/bin/python` in place of `python3` when the project has a `.venv/`). Fix each ERROR that the
    confirmed scope covers. Report the ERRORs that stay, and do not fix them unasked. Judge
    each WARN. The warning about a missing setup record is expected: `ast.lock` replaces it.
 2. Open each new file cold and confirm that it can be read on its own.

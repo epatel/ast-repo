@@ -4,7 +4,7 @@ description: Check this project's agent docs (CLAUDE.md imports, card index, set
 
 Run the agent-docs checker on this project and report what it finds.
 
-1. Run `python3 -I .claude/scripts/check-agent-docs.py .` from the project root. The script
+1. Run `python3 -I .claude/scripts/check-agent-docs.py .` (with the project's Python: `.venv/bin/python` in place of `python3` when the project has a `.venv/`) from the project root. The script
    is read-only and needs Python 3.9 or newer.
 2. If it prints `0 error(s), 0 warning(s)`, say so and stop.
 3. Otherwise list each finding with its file. For each one, say what the fix is: a dead

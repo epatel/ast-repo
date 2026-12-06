@@ -13,7 +13,7 @@ Do the steps in order. Do not make a commit.
 
 ## Check
 
-Run `python3 -I .claude/scripts/check-agent-docs.py .` if that script is installed. Fix each
+Run `python3 -I .claude/scripts/check-agent-docs.py .` (with the project's Python: `.venv/bin/python` in place of `python3` when the project has a `.venv/`) if that script is installed. Fix each
 ERROR that this pattern caused. Report the others. Judge each WARN.
 
 ---
