@@ -4,6 +4,7 @@ Short reference files. Read a card when the situation after its dash matches the
 `ast` copies these lines into the card index of each project that installs a card.
 
 - [standing-defaults](cards/standing-defaults.md) — installing a Python dependency, or changing a stored schema
+- [api-contracts](cards/api-contracts.md) — defining, changing or versioning an API, protocol or file format that separately built programs share
 - [agent-setup](cards/agent-setup.md) — adding, changing or updating a skill, command, script or card
 - [code-health](cards/code-health.md) — setting up or updating aihealth code-health feedback (hooks, MCP, pinned install)
 - [cards-instructions](cards/cards-instructions.md) — adding, changing or retiring a single card, or editing the card index

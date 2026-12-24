@@ -32,7 +32,8 @@ GitHub at that tag.
      `ast add <name> --force` after the user agrees. If it has local edits, show them and
      let the user choose.
 4. For each path in `copied`, add the card it came from. `cards/standing-defaults.md` is
-   `org:card/standing-defaults`: run `ast add org:card/standing-defaults`. Handle `adopted`
+   `org:card/standing-defaults`: run `ast add org:card/standing-defaults`.
+   `cards/api-contracts.md` is `org:card/api-contracts` in the same way. Handle `adopted`
    and `blocked` as in step 3. The record's `sha256` tells whether the copy was edited
    after the older setup copied it.
 5. Tidy the card index. `ast` lists the cards it installs in `CARDS.md` and links that file
