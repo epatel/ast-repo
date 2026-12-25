@@ -4,6 +4,12 @@ Changes to `https://ai.memention.net/setup` and its pattern cards that an existi
 
 Each entry: a version heading, then one item per change with `Affects:` (pattern IDs from the setup's table, `copied:<path>`, or `all`) and `Action:` (what to do in a project that applied it — "none" if the change needs no project edits).
 
+## 2026-12-25
+
+### New pattern: Project Lifecycle
+- Affects: new pattern `project-lifecycle`
+- Action: offer it, experimental. Recommend it when the project stores data or will have users. Recommend declining for a one-off script. If accepted, ask the user for the stage (Planning, Building or Running), copy `https://ai.memention.net/cards/project-lifecycle.md` to `cards/`, index it, and record it under `copied`. Then copy only the block for that stage into `CLAUDE.md`. If the project also has the Standing Defaults card, the stage section decides when its migration rule starts. In a project that `ast` manages (it has `ast.lock`), run `ast prompt project-lifecycle` instead.
+
 ## 2026-12-24
 
 ### New pattern: API Contracts

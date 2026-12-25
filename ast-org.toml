@@ -17,8 +17,8 @@ repo = "."
 
 # The baseline leaves what ai.memention.net/setup leaves: the review skill, a card that says
 # how ast manages the copies, and the agent-docs checker. Pattern cards are in no set: the
-# setup offers each pattern, and `ast prompt standing-defaults` and `ast prompt api-contracts`
-# add their card when the user chooses it.
+# setup offers each pattern, and `ast prompt standing-defaults`, `ast prompt api-contracts`
+# and `ast prompt project-lifecycle` add their card when the user chooses it.
 # Other skills are offered per project in the setup's scope step.
 [sets.default]
 description = "Baseline for every project"

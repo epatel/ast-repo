@@ -16,6 +16,7 @@ and the docs that the chosen patterns write.
 | `CARDS.md` | One line per card that says when to read it. `ast` copies these lines into a project's card index. |
 | `cards/standing-defaults.md` | Card from ai.memention.net: Python venv and migration-path defaults. |
 | `cards/api-contracts.md` | Card from ai.memention.net: one definition, generated code and version rules for formats that separately built programs share. Experimental. |
+| `cards/project-lifecycle.md` | Card from ai.memention.net: the stages Planning, Building and Running, a block for each to copy into `CLAUDE.md`, and the checklist before Running. Experimental. |
 | `cards/agent-setup.md` | Card that tells agents and people how the installed tools are managed. |
 | `cards/code-health.md` | Card from ai.memention.net: aihealth code-health feedback via hooks, MCP and a pinned venv install. |
 | `cards/cards-instructions.md` | Card from ai.memention.net: the context-card model and the rules for adding or changing a card. |
@@ -29,7 +30,7 @@ and the docs that the chosen patterns write.
 | `scripts/check-agent-docs.py` | Checker from ai.memention.net for `CLAUDE.md` imports, the card index and the setup record. Read-only, standard library only. |
 | `prompts/setup.md` | Steps that `ast prompt setup epatel/ast-repo` adds after the tools are installed: assess the project, propose the patterns below, apply the confirmed ones, verify. |
 | `prompts/adopt.md` | Steps that `ast prompt adopt epatel/ast-repo` adds: move a project that the older ai.memention.net/setup set up (`.claude/agent-setup.json`) to `ast`, keeping the user's choices. |
-| `prompts/<pattern>.md` | One prompt for each ai.memention.net pattern (`known-stack`, `context-cards`, `feature-first`, `feature-first-advanced`, `two-tier`, `project-plan`, `standing-defaults`, `api-contracts`, `hooks-over-prose`, `code-health`), plus `anthropic-skills` and `install-tools`. A project prints one with `ast prompt <name>`. Each includes its pattern text from `cards/`. |
+| `prompts/<pattern>.md` | One prompt for each ai.memention.net pattern (`known-stack`, `context-cards`, `feature-first`, `feature-first-advanced`, `two-tier`, `project-plan`, `standing-defaults`, `api-contracts`, `project-lifecycle`, `hooks-over-prose`, `code-health`), plus `anthropic-skills` and `install-tools`. A project prints one with `ast prompt <name>`. Each includes its pattern text from `cards/`. |
 | `setup-changelog.md` | The changelog of the patterns, from ai.memention.net. `ast prompt changelog` prints it with notes for projects that `ast` manages. |
 | `commands/check-agent-docs.md` | Slash command `/check-agent-docs` that runs the script and explains the findings. |
 
@@ -39,9 +40,9 @@ Skills are not copied into this repo. The sets refer to them in their own repos.
 
 The pattern cards are in no set. `ast prompt setup` offers each pattern, and the user chooses.
 Most prompts include their card, so a project does not need a copy, just as
-ai.memention.net/setup only reads them during setup. `ast prompt standing-defaults` and
-`ast prompt api-contracts` add their card to the project, because agents need its rules
-after the setup too.
+ai.memention.net/setup only reads them during setup. `ast prompt standing-defaults`,
+`ast prompt api-contracts` and `ast prompt project-lifecycle` add their card to the project,
+because agents need it after the setup too.
 
 ## The sets
 

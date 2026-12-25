@@ -52,6 +52,7 @@ Show the user a summary, and ask which patterns to apply:
 | Shared Project Plan | `ast prompt project-plan` | One `project-plan.md` with the goal and live state that every agent reads first | Work spread over subagents, worktrees, or autonomous runs |
 | Standing Defaults | `ast prompt standing-defaults` | Python venv always, and a migration path for stored data | A project that runs Python or stores data |
 | API Contracts ⚗️ | `ast prompt api-contracts` | One definition file per API or data format, generated code, shared example messages, and version rules | Two separately built programs that exchange data |
+| Project Lifecycle ⚗️ | `ast prompt project-lifecycle` | Records the stage (Planning, Building, Running) in `CLAUDE.md`, so agents know if data is disposable and when backups and migrations start | A project that stores data or will have users, most of all a new one |
 | Hooks Over Prose | `ast prompt hooks-over-prose` | Moves mechanical "always/never" rules into settings and hooks | Instruction files with rules that a script can check |
 | Code Health Feedback ⚗️ | `ast prompt code-health` | Installs aihealth, pinned, and wires it into hooks and MCP | Projects where agents regularly change code |
 | Agent Skills | (see below) | Adds skills from `epatel/agent-skills` beyond the set, or turns off set skills that do not apply | Any project: refactoring, planning, discovery, reviews, writing |
